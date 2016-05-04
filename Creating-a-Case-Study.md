@@ -1,0 +1,1 @@
+# How to create a Case Study in the Medial Loft CMS
