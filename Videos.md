@@ -1,4 +1,4 @@
-# Creating Video Galleries
+# Creating A Video
 
 * Visit [medialoft.com/wp-admin](http://medialoft.com/wp-admin)
 * Enter you user credentials to login
