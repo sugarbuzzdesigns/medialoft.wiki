@@ -32,5 +32,3 @@
 
 * Now, view your new gallery by going to the [Gallery Listing Page](http://www.medialoft.com/video-galleries/) and clicking the title of the new gallery you created.
 
-![permalink](http://sugarbuzzdesigns.com/wiki/medialoft/images/new_gallery/new_gallery_8_url_perma.jpg)
-
