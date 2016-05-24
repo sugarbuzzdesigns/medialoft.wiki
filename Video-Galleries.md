@@ -37,4 +37,4 @@
 
 * Take note of the id that has been created for this video. You will need this unique number in order to add the video to a specific video gallery. 
 
-![video is](http://sugarbuzzdesigns.com/wiki/medialoft/images/new_video/new_video_11_published_id.jpg)
+![video ids](http://sugarbuzzdesigns.com/wiki/medialoft/images/new_video/new_video_11_published_id.jpg)
