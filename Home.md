@@ -7,4 +7,4 @@
 * Videos & Video Galleries - [http://www.medialoft.com/video-galleries/](http://www.medialoft.com/video-galleries/)
     * [Creating Videos & Video Galleries](https://github.com/sugarbuzzdesigns/media-loft/wiki/Videos-&-Video-Galleries)
         * [Creating Videos](https://github.com/sugarbuzzdesigns/media-loft/wiki/Videos)
-
+        * [Creating Video Galleries](https://github.com/sugarbuzzdesigns/media-loft/wiki/Video-Galleries)
