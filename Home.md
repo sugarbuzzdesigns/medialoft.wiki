@@ -1,4 +1,10 @@
 # Table of Contents
+* About Page - [http://www.medialoft.com/about/](http://www.medialoft.com/about/)
+    * [Updating About Videos video]
+    * [Updating the History Section]
+    * [Updating the Clients Section]
+    * [Updating the People Section]
+
 
 * Case Studies - [http://www.medialoft.com/work/](http://www.medialoft.com/work/)
     * [Creating a Case Study](https://github.com/sugarbuzzdesigns/media-loft/wiki/Creating-a-Case-Study)
