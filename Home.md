@@ -1,9 +1,9 @@
 # Table of Contents
 * About Page - [http://www.medialoft.com/about/](http://www.medialoft.com/about/)
     * [Updating About Videos video]
-    * [Updating the History Section]
-    * [Updating the Clients Section]
-    * [Updating the People Section]
+    * [Updating the History Section](https://github.com/sugarbuzzdesigns/media-loft/wiki/About-Page:-Updating-the-History-section)
+    * [Updating the Clients Section](https://github.com/sugarbuzzdesigns/media-loft/wiki/About-Page:-Updating-the-Clients-section)
+    * [Updating the People Section](https://github.com/sugarbuzzdesigns/media-loft/wiki/About-Page:-Updating-the-People-section)
 
 
 * Case Studies - [http://www.medialoft.com/work/](http://www.medialoft.com/work/)
