@@ -1,0 +1,1 @@
+About Page: Updating the People section
