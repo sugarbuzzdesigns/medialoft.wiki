@@ -1,5 +1,5 @@
 # Table of Contents
-* Home Page - [http://www.medialoft.com/about/](http://www.medialoft.com/)
+* Home Page - [http://www.medialoft.com](http://www.medialoft.com)
 * About Page - [http://www.medialoft.com/about/](http://www.medialoft.com/about/)
     * [Updating About Videos video](https://github.com/sugarbuzzdesigns/media-loft/wiki/About-Page:-Updating-Section-Videos)
     * [Updating the History Section](https://github.com/sugarbuzzdesigns/media-loft/wiki/About-Page:-Updating-the-History-section)
