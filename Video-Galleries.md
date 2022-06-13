@@ -8,7 +8,7 @@
 
 * Click the Add New button
 
-![add new](http://sugarbuzzdesigns.com/wiki/medialoft/images/new_gallery/new_gallery_2_add_new.jpg)
+![add new page](https://github.com/sugarbuzzdesigns/media-loft/blob/master/docs/video-gallery-add-new-page.png)
 
 * Enter a title for the gallery
 
